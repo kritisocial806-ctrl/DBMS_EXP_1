@@ -1,4 +1,4 @@
-# DBMS_EXP_1
+# DBMS_PRAC_QUES_1
 # 🗄️ How to Access SQL (MySQL/MariaDB)
 
 > A step-by-step guide to access MySQL/MariaDB database using XAMPP on Windows and macOS.
